@@ -1,11 +1,31 @@
-# React + TypeScript + Vite
+# QMD LED 官方网站
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+这是一个基于 React + TypeScript + Vite 构建的现代化企业官网，专为 QMD LED 照明公司设计。
 
-Currently, two official plugins are available:
+## 项目特性
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- 🌐 **多语言支持** - 中英文双语切换
+- 📱 **响应式设计** - 完美适配各种设备
+- 🎨 **现代化UI** - 使用 Tailwind CSS 构建优雅界面
+- 🗺️ **地图集成** - 集成高德地图显示公司位置
+- ⚡ **高性能** - Vite 构建工具，快速开发和部署
+- 🔧 **TypeScript** - 类型安全的开发体验
+
+## 最新优化 (2025-01-16)
+
+### 页面头部统一优化
+- ✅ 创建了统一的 `PageHeader` 组件
+- ✅ 统一了所有页面的头部布局和风格
+- ✅ 支持渐变背景、按钮组合、统计数据展示
+- ✅ 添加了优雅的波浪装饰效果
+- ✅ 优化了响应式设计和视觉效果
+
+### 涉及页面
+- 关于我们 (About) - 包含统计数据展示
+- 产品中心 (Products) - 简洁的标题展示
+- 定制服务 (CustomService) - 包含行动按钮
+- 新闻资讯 (News) - 标准头部布局
+- 联系我们 (Contact) - 深色渐变主题
 
 ## Expanding the ESLint configuration
 

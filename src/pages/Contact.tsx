@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { MapPin, Phone, Clock, User, ExternalLink } from 'lucide-react';
 import { useLanguage } from '../contexts/LanguageContext';
 import LeafletMap from '../components/LeafletMap';
+import PageHeader from '../components/PageHeader';
 
 interface FormData {
   name: string;
@@ -110,18 +111,11 @@ const Contact: React.FC = () => {
   return (
     <div className="min-h-screen bg-gray-50">
       {/* 页面标题 */}
-      <div className="bg-gradient-to-r from-blue-800 to-indigo-900 text-white pt-32 pb-16">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center">
-            <h1 className="text-4xl md:text-5xl font-bold mb-4">
-              {t('contact.title')}
-            </h1>
-            <p className="text-xl text-blue-100 max-w-2xl mx-auto">
-              {t('contact.subtitle')}
-            </p>
-          </div>
-        </div>
-      </div>
+      <PageHeader
+        title={t('contact.title')}
+        subtitle={t('contact.subtitle')}
+        backgroundGradient="from-blue-600 to-blue-800"
+      />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">

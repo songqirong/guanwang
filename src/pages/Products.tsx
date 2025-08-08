@@ -2,6 +2,7 @@ import React, { useState, useMemo } from 'react';
 import { Search, Filter, Grid, List } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { useLanguage } from '../contexts/LanguageContext';
+import PageHeader from '../components/PageHeader';
 
 // 产品类型定义
 interface Product {
@@ -166,16 +167,11 @@ export default function Products() {
   return (
     <div className="min-h-screen bg-gray-50">
       {/* 页面头部 */}
-      <div className="bg-white shadow-sm pt-24">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-          <div className="text-center">
-            <h1 className="text-3xl font-bold text-gray-900 mb-4">{t('products.title')}</h1>
-            <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-              {t('products.subtitle')}
-            </p>
-          </div>
-        </div>
-      </div>
+      <PageHeader
+        title={t('products.title')}
+        subtitle={t('products.subtitle')}
+        backgroundGradient="from-blue-600 to-blue-800"
+      />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
         <div className="flex flex-col lg:flex-row gap-8">

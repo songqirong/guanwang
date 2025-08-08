@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { Search, Calendar, Tag, ArrowRight } from 'lucide-react';
 import { newsCategories, getNewsByCategory, searchNews, getCategoryName } from '../data/newsData';
 import { useLanguage } from '../contexts/LanguageContext';
+import PageHeader from '../components/PageHeader';
 
 const News: React.FC = () => {
   const { t } = useLanguage();
@@ -39,16 +40,11 @@ const News: React.FC = () => {
   return (
     <div className="min-h-screen bg-gray-50">
       {/* 页面头部 */}
-      <div className="bg-gradient-to-r from-blue-600 to-blue-800 text-white pt-24">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-          <div className="text-center">
-            <h1 className="text-4xl font-bold mb-4">{t('news.title')}</h1>
-            <p className="text-xl text-blue-100 max-w-2xl mx-auto">
-              {t('news.subtitle')}
-            </p>
-          </div>
-        </div>
-      </div>
+      <PageHeader
+        title={t('news.title')}
+        subtitle={t('news.subtitle')}
+        backgroundGradient="from-blue-600 to-blue-800"
+      />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         {/* 搜索和筛选区域 */}

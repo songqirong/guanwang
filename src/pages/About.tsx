@@ -2,6 +2,7 @@ import React from 'react';
 import { Building2, Award, Factory, Users, CheckCircle } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { useLanguage } from '../contexts/LanguageContext';
+import PageHeader from '../components/PageHeader';
 
 const About: React.FC = () => {
   const { t } = useLanguage();
@@ -92,35 +93,30 @@ const About: React.FC = () => {
   return (
     <div className="min-h-screen bg-gray-50">
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-r from-blue-600 to-blue-800 text-white py-20 pt-24">
-        <div className="absolute inset-0 bg-black opacity-20"></div>
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h1 className="text-4xl md:text-6xl font-bold mb-6">
-            {t('about.hero.title')}
-          </h1>
-          <p className="text-xl md:text-2xl mb-8 max-w-3xl mx-auto">
-            {t('about.hero.subtitle')}
-          </p>
-          <div className="flex flex-wrap justify-center gap-8 text-center">
-            <div>
-              <div className="text-3xl font-bold">16+</div>
-              <div className="text-blue-200">{t('about.hero.stats.experience')}</div>
-            </div>
-            <div>
-              <div className="text-3xl font-bold">12000+</div>
-              <div className="text-blue-200">{t('about.hero.stats.facility')}</div>
-            </div>
-            <div>
-              <div className="text-3xl font-bold">1000+</div>
-              <div className="text-blue-200">{t('about.hero.stats.clients')}</div>
-            </div>
-            <div>
-              <div className="text-3xl font-bold">50+</div>
-              <div className="text-blue-200">{t('about.hero.stats.countries')}</div>
-            </div>
-          </div>
-        </div>
-      </section>
+      <PageHeader
+        title={t('about.hero.title')}
+        subtitle={t('about.hero.subtitle')}
+        backgroundGradient="from-blue-600 to-blue-800"
+        showStats={true}
+        stats={[
+          {
+            value: "16+",
+            label: t('about.hero.stats.experience')
+          },
+          {
+            value: "12000+",
+            label: t('about.hero.stats.facility')
+          },
+          {
+            value: "1000+",
+            label: t('about.hero.stats.clients')
+          },
+          {
+            value: "50+",
+            label: t('about.hero.stats.countries')
+          }
+        ]}
+      />
 
       {/* Company Introduction */}
       <section className="py-16">
